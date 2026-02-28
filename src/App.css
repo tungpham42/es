@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700&display=swap");
+
+body {
+  background-color: #fcfbf8; /* Nền màu kem ấm áp */
+  color: #3d405b; /* Màu chữ xanh navy xám học thuật */
+  font-family: "Lexend Deca", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Định dạng nội dung bài giảng AI (Markdown) */
+.markdown-body {
+  font-family: "Lexend Deca", sans-serif;
+  color: #3d405b;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3 {
+  color: #e07a5f; /* Đỏ gạch nung ấm áp cho tiêu đề */
+  border-bottom: 2px dashed #f2efe9;
+  padding-bottom: 10px;
+  margin-top: 24px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.markdown-body strong {
+  color: #d96c4e;
+  font-weight: 600;
+  background-color: #fff3f0; /* Highlight nhẹ cho từ vựng */
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  padding-left: 24px;
+}
+
+.markdown-body li {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+/* Khối trích dẫn (Blockquote) hoặc các ghi chú */
+.markdown-body blockquote {
+  border-left: 4px solid #81b29a; /* Viền xanh sage dịu mắt */
+  background-color: #f4f8f6;
+  padding: 16px 20px;
+  border-radius: 0 12px 12px 0;
+  color: #555;
+  margin: 20px 0;
+  font-style: italic;
+}
+
+/* Custom thanh cuộn cho gọn gàng */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #dcdcdc;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c0c0c0;
+}
